@@ -1,0 +1,607 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Mega Tile · Marketing Pitch 2026–2027</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400&family=Outfit:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+:root{
+  --terra:#AB6049;--terra-l:#C4806A;--terra-pale:#F5E8E4;
+  --ink:#0D0D0D;--chalk:#FAFAF8;--stone:#E8E3DC;--warm:#F2EFE9;
+  --navy:#042C53;--navy-l:#0C447C;--navy-pale:#E6F1FB;
+  --text:#0D0D0D;--text2:#5C5854;--border:rgba(0,0,0,0.1);--bg:#fff;--bg2:#F7F5F2;
+}
+body{background:#EDE9E3;font-family:'Outfit',sans-serif;color:var(--text)}
+.page{max-width:900px;margin:0 auto;padding:2rem 1rem}
+.deck{display:flex;flex-direction:column;gap:2px;border-radius:14px;overflow:hidden;box-shadow:0 24px 80px rgba(0,0,0,0.14)}
+
+/* ── COVER ── */
+.cover{min-height:340px;background:#0D0D0D;display:flex;flex-direction:column;justify-content:flex-end;padding:2.5rem;position:relative;overflow:hidden}
+.cp{position:absolute;inset:0;opacity:.05;background-image:repeating-linear-gradient(0deg,#fff 0,#fff 1px,transparent 1px,transparent 36px),repeating-linear-gradient(90deg,#fff 0,#fff 1px,transparent 1px,transparent 36px)}
+.cover-label{font-size:10px;letter-spacing:.3em;color:var(--terra);text-transform:uppercase;margin-bottom:.5rem;position:relative;z-index:1}
+.cover-h{font-family:'Cormorant Garamond',serif;font-size:3rem;font-weight:700;color:#fff;line-height:1.05;position:relative;z-index:1}
+.cover-h span{color:var(--terra)}
+.cover-bar{width:44px;height:2px;background:var(--terra);margin:.9rem 0;position:relative;z-index:1}
+.cover-tags{display:flex;gap:8px;flex-wrap:wrap;position:relative;z-index:1}
+.ctag{font-size:10px;padding:3px 10px;border:0.5px solid rgba(171,96,73,.45);color:rgba(255,255,255,.45);border-radius:20px}
+
+/* ── SLIDE BASE ── */
+.slide{background:var(--bg);padding:2.5rem;position:relative}
+.slide-dark{background:#0D0D0D;padding:2.5rem;position:relative}
+.stag{position:absolute;top:1.4rem;right:2rem;font-size:10px;color:var(--text2);letter-spacing:.12em;text-transform:uppercase}
+.stag-d{position:absolute;top:1.4rem;right:2rem;font-size:10px;color:rgba(255,255,255,.2);letter-spacing:.12em;text-transform:uppercase}
+.sh{display:flex;align-items:baseline;gap:10px;margin-bottom:1.4rem}
+.sn{font-family:'Cormorant Garamond',serif;font-size:2.6rem;font-weight:700;color:var(--terra);opacity:.18;line-height:1}
+.sl{font-size:10px;letter-spacing:.2em;text-transform:uppercase;color:var(--terra);font-weight:500;margin-bottom:2px}
+.st{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--text)}
+.st-w{font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:#fff}
+
+/* ── COMPONENTS ── */
+.bigidea{background:var(--terra);border-radius:12px;padding:1.75rem;text-align:center;margin-bottom:1.4rem}
+.bi-ey{font-size:10px;letter-spacing:.22em;text-transform:uppercase;color:rgba(255,255,255,.55);margin-bottom:.4rem}
+.bi-h{font-family:'Cormorant Garamond',serif;font-size:1.85rem;font-weight:700;color:#fff;line-height:1.1}
+.bi-s{font-size:11px;color:rgba(255,255,255,.62);margin-top:.6rem;max-width:480px;margin-left:auto;margin-right:auto;line-height:1.7}
+
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:1.4rem}
+.g2{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:1.4rem}
+.g4{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:1.4rem}
+.g32{display:grid;grid-template-columns:1fr 2fr;gap:14px;margin-bottom:1.4rem}
+
+.card{border:0.5px solid var(--border);border-radius:12px;padding:1.1rem}
+.card-t{font-size:13px;font-weight:600;margin-bottom:.35rem;color:var(--text)}
+.card-d{font-size:11px;color:var(--text2);line-height:1.6}
+.card-terra{border-top:2px solid var(--terra)}
+.card-navy{border-top:2px solid var(--navy)}
+.card-stone{border-top:2px solid #888780}
+
+.infobox{background:var(--bg2);border-radius:8px;padding:1rem;font-size:11px;color:var(--text2);line-height:1.7;border:0.5px solid var(--border)}
+.infobox strong{color:var(--text);display:block;margin-bottom:.25rem;font-size:12px;font-weight:600}
+.note{border-left:2px solid var(--terra);padding:.65rem 1rem;font-size:11px;color:var(--terra);line-height:1.6;background:#AB604910;margin-top:.75rem}
+.note-navy{border-left:2px solid var(--navy);padding:.65rem 1rem;font-size:11px;color:var(--navy-l);line-height:1.6;background:#042C5310;margin-top:.75rem}
+
+/* ── DUAL CAMPAIGN SPLIT ── */
+.dual{display:grid;grid-template-columns:1fr 1fr;gap:0;border-radius:12px;overflow:hidden;border:0.5px solid var(--border);margin-bottom:1.4rem}
+.dual-a{background:#0D0D0D;padding:1.25rem}
+.dual-b{background:var(--navy);padding:1.25rem}
+.dual-label{font-size:10px;letter-spacing:.18em;text-transform:uppercase;font-weight:600;margin-bottom:.5rem}
+.dual-title{font-family:'Cormorant Garamond',serif;font-size:1.2rem;font-weight:700;margin-bottom:.6rem}
+.dual-rows{font-size:11px;line-height:1.9}
+.dual-row{display:flex;align-items:flex-start;gap:6px}
+.dual-dot{width:5px;height:5px;border-radius:50%;margin-top:5px;flex-shrink:0}
+
+/* ── PLATFORM STRIP ── */
+.plat-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:1.4rem}
+.plat{border:0.5px solid var(--border);border-radius:10px;padding:1rem}
+.plat-name{font-size:12px;font-weight:600;color:var(--text);margin-bottom:.2rem}
+.plat-pct{font-family:'Cormorant Garamond',serif;font-size:1.4rem;font-weight:700;color:var(--terra);margin-bottom:.3rem}
+.plat-role{font-size:10px;color:var(--text2);line-height:1.5}
+
+/* ── CALENDAR TABLE ── */
+.cal{width:100%;border-collapse:collapse;margin-bottom:1.4rem;font-size:10px}
+.cal th{font-size:9px;font-weight:600;color:var(--text2);padding:5px 6px;border-bottom:0.5px solid var(--border);text-align:left;white-space:nowrap;background:var(--bg2)}
+.cal td{padding:7px 6px;border-bottom:0.5px solid var(--border);vertical-align:top;line-height:1.5;color:var(--text2)}
+.cal td:first-child{color:var(--text);font-weight:500;white-space:nowrap;font-size:11px}
+.cal tr:last-child td{border-bottom:none}
+.badge{display:inline-block;font-size:9px;padding:2px 7px;border-radius:10px;font-weight:500;white-space:nowrap}
+.bw{background:#4B152818;color:#72243E}
+.ba{background:#042C5318;color:#0C447C}
+.br{background:#41240218;color:#633806}
+.bl{background:#0D0D0D18;color:var(--terra)}
+.bb{background:var(--bg2);color:var(--text2);border:0.5px solid var(--border)}
+
+/* ── CONTENT ENGINE ── */
+.flow{border:0.5px solid var(--border);border-radius:12px;padding:1.25rem;margin-bottom:1.4rem}
+.flow-title{font-size:12px;font-weight:600;color:var(--text);margin-bottom:.75rem;display:flex;align-items:center;gap:6px}
+.flow-row{display:flex;align-items:flex-start;gap:8px;margin-bottom:.4rem}
+.flow-arr{font-size:11px;color:var(--terra);min-width:14px;padding-top:1px}
+.flow-txt{font-size:11px;color:var(--text2);line-height:1.55}
+.flow-txt strong{color:var(--text);font-weight:600}
+
+.social-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin-bottom:1.4rem}
+.soc{border:0.5px solid var(--border);border-radius:10px;padding:.9rem}
+.soc-name{font-size:10px;font-weight:600;color:var(--terra);letter-spacing:.1em;text-transform:uppercase;margin-bottom:.3rem}
+.soc-freq{font-size:10px;color:var(--text2);margin-bottom:.4rem;font-weight:500}
+.soc-items{font-size:10px;color:var(--text2);line-height:1.75}
+
+/* ── AUDIENCE SEGMENT ── */
+.seg-split{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:1.4rem}
+.seg-a{border:0.5px solid var(--border);border-radius:12px;padding:1.25rem;border-top:2px solid var(--terra)}
+.seg-b{border:0.5px solid var(--border);border-radius:12px;padding:1.25rem;border-top:2px solid var(--navy)}
+.seg-brand{font-size:10px;font-weight:600;letter-spacing:.14em;text-transform:uppercase;margin-bottom:.35rem}
+.seg-title{font-size:13px;font-weight:600;color:var(--text);margin-bottom:.35rem}
+.seg-desc{font-size:11px;color:var(--text2);line-height:1.6;margin-bottom:.6rem}
+.tags{display:flex;flex-wrap:wrap;gap:4px}
+.tag{font-size:10px;padding:2px 8px;background:var(--bg2);border-radius:10px;color:var(--text2);border:0.5px solid var(--border)}
+.seg-rule{margin-top:.75rem;padding-top:.75rem;border-top:0.5px solid var(--border)}
+
+/* ── PRODUCT GRID ── */
+.prod-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-bottom:1.4rem}
+.prod{border:0.5px solid var(--border);border-radius:10px;overflow:hidden}
+.prod-swatch{height:56px}
+.prod-info{padding:.75rem}
+.prod-name{font-size:11px;font-weight:600;color:var(--text);margin-bottom:2px}
+.prod-sub{font-size:10px;color:var(--text2);line-height:1.4;margin-bottom:4px}
+.prod-usp{font-size:10px;color:var(--terra);font-weight:500}
+
+/* ── SCRIPT ── */
+.script-wrap{background:rgba(255,255,255,.04);border:0.5px solid rgba(255,255,255,.08);border-radius:10px;padding:1.25rem;margin-bottom:1rem}
+.cast-row{display:flex;gap:14px;margin-bottom:1rem;flex-wrap:wrap}
+.cpill{display:inline-block;font-size:10px;padding:3px 10px;border-radius:20px;font-weight:500}
+.cp-e{background:var(--terra);color:#fff}
+.cp-k{background:#2C2C2A;color:rgba(255,255,255,.7);border:0.5px solid rgba(255,255,255,.12)}
+.clbl{font-size:10px;color:rgba(255,255,255,.3);margin-top:3px}
+.tc{font-size:10px;color:var(--terra);font-weight:600;display:inline-block;min-width:42px}
+.sdir{font-size:11px;color:rgba(255,255,255,.3);font-style:italic;margin-bottom:.4rem;line-height:1.5}
+.sdial{font-size:12px;color:rgba(255,255,255,.8);line-height:1.6;margin-bottom:.7rem}
+.ssuper{font-size:10px;color:var(--terra);font-weight:500;margin-bottom:.7rem;padding-left:42px}
+.sdiv{height:0.5px;background:rgba(255,255,255,.07);margin:.65rem 0}
+.sfinal{font-family:'Cormorant Garamond',serif;font-size:1.1rem;font-weight:700;color:#fff;margin-top:.5rem}
+
+/* ── CTA SLIDE ── */
+.cta-slide{background:#0D0D0D;text-align:center;padding:3rem 2.5rem}
+.cta-label{font-size:10px;letter-spacing:.25em;color:var(--terra);text-transform:uppercase;margin-bottom:.4rem}
+.cta-h{font-family:'Cormorant Garamond',serif;font-size:2.2rem;font-weight:700;color:#fff;line-height:1.05}
+.cta-h span{color:var(--terra)}
+.cta-bar{width:36px;height:2px;background:var(--terra);margin:.9rem auto}
+.cta-s{font-size:11px;color:rgba(255,255,255,.35);max-width:440px;margin:0 auto 2rem;line-height:1.8}
+.cta-btns{display:flex;justify-content:center;gap:10px;flex-wrap:wrap}
+.btn-p{background:var(--terra);color:#fff;border:none;padding:10px 22px;border-radius:8px;font-size:11px;font-weight:600;cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block}
+.btn-g{background:transparent;color:rgba(255,255,255,.55);border:0.5px solid rgba(255,255,255,.18);padding:10px 22px;border-radius:8px;font-size:11px;cursor:pointer;font-family:inherit;text-decoration:none;display:inline-block}
+
+@media(max-width:640px){
+  .g3,.g4,.plat-strip,.social-grid,.prod-grid,.seg-split,.dual{grid-template-columns:1fr}
+  .dual{border-radius:12px}
+  .cover-h{font-size:2.2rem}
+  .cta-h{font-size:1.8rem}
+}
+</style>
+</head>
+<body>
+<div class="page">
+<div class="deck">
+
+<!-- ── SLIDE 1: COVER ── -->
+<div class="cover">
+  <div class="cp"></div>
+  <div class="cover-label">Mega Tile · Sri Lanka · Marketing Pitch 2026–2027</div>
+  <div class="cover-h">Surface <span>Magic.</span><br>Sold Right.</div>
+  <div class="cover-bar"></div>
+  <div class="cover-tags">
+    <span class="ctag">Jun 2026 – Jun 2027</span>
+    <span class="ctag">Two Parallel Campaigns</span>
+    <span class="ctag">30 Pieces / Month · FB &amp; IG</span>
+    <span class="ctag">TikTok + YouTube Repurposed</span>
+    <span class="ctag">YouTube TVC · Posh Launch</span>
+    <span class="ctag">Paid Advertising · 3 Platforms</span>
+  </div>
+  <div style="position:relative;z-index:1;margin-top:1.25rem;padding-top:1rem;border-top:0.5px solid rgba(255,255,255,.08);display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px">
+    <div style="font-size:10px;color:rgba(255,255,255,.2);letter-spacing:.06em">Presented by</div>
+    <div style="font-size:12px;font-weight:500;color:rgba(255,255,255,.45);letter-spacing:.04em">Artiste Connection Agency Pvt Ltd</div>
+  </div>
+</div>
+
+<!-- ── SLIDE 2: BRAND VOICE ── -->
+<div class="slide">
+  <div class="stag">01 · Brand</div>
+  <div class="sh"><div class="sn">01</div><div><div class="sl">Who we are</div><div class="st">The story of ceramic</div></div></div>
+  <div style="background:#0D0D0D;border-radius:12px;padding:1.75rem;margin-bottom:1.4rem">
+    <div style="font-family:'Cormorant Garamond',serif;font-size:1.05rem;font-style:italic;color:rgba(255,255,255,.6);line-height:1.9;border-left:2px solid var(--terra);padding-left:1rem">"Mega Tile elevates ordinary environments into remarkable experiences. Our innovative porcelain stoneware transcends traditional boundaries. We invite you to join the Surface Magic."</div>
+  </div>
+  <div class="g3">
+    <div class="card card-terra"><div class="card-t">Endurance</div><div class="card-d">Beauty that defies time. Strength that conquers elements. Surfaces that age gracefully while maintaining original splendor.</div></div>
+    <div class="card card-terra"><div class="card-t">Heritage</div><div class="card-d">Born in Morbi's legendary ceramic heartland. 30+ years of artisanal mastery meeting cutting-edge innovation.</div></div>
+    <div class="card card-terra"><div class="card-t">Performance</div><div class="card-d">Engineered excellence meets natural purity. Superior technical prowess through carefully curated raw materials.</div></div>
+  </div>
+  <div class="note">Large format tiles — 800×1600mm, 1200×2400mm, 1200×1800mm, 800×2400mm — are a defining strength of <strong>Mega Tiles as a brand</strong> across the full product range. This is not exclusive to any single product line.</div>
+</div>
+
+<!-- ── SLIDE 3: THE BIG IDEA ── -->
+<div class="slide">
+  <div class="stag">02 · Big Idea</div>
+  <div class="sh"><div class="sn">02</div><div><div class="sl">Overarching campaign</div><div class="st">One idea. Every surface.</div></div></div>
+  <div class="bigidea">
+    <div class="bi-ey">Campaign big idea — Jun 2026 to Jun 2027</div>
+    <div class="bi-h">"Your Space Has a Story.<br>Let the Surface Tell It."</div>
+    <div class="bi-s">Every home, office, hotel, and wedding venue has a story. Mega Tile surfaces are the canvas that carries it — through texture, scale, finish, and depth. We don't sell tiles. We sell the feeling of a space done right.</div>
+  </div>
+  <div class="g3">
+    <div class="card card-terra"><div class="card-t">Brand layer</div><div class="card-d">Mega Tile as Sri Lanka's definitive surface authority. Positioned above Vinto on quality, innovation, and range depth.</div></div>
+    <div class="card card-terra"><div class="card-t">Product layer</div><div class="card-d">Two parallel product campaigns — Posh as the premium hero, and the general Mega Tiles range running simultaneously.</div></div>
+    <div class="card card-terra"><div class="card-t">Community layer</div><div class="card-d">Architects, designers, couples, and contractors as cultural ambassadors. Build a community of space-makers around the brand.</div></div>
+  </div>
+</div>
+
+<!-- ── SLIDE 4: TWO CAMPAIGNS ── -->
+<div class="slide">
+  <div class="stag">03 · Campaigns</div>
+  <div class="sh"><div class="sn">03</div><div><div class="sl">Structure</div><div class="st">Two campaigns. Running in parallel. Every month.</div></div></div>
+  <div class="dual">
+    <div class="dual-a">
+      <div class="dual-label" style="color:var(--terra)">Campaign A</div>
+      <div class="dual-title" style="color:#fff">Posh by Mega Tile</div>
+      <div class="dual-rows" style="color:rgba(255,255,255,.55)">
+        <div class="dual-row"><div class="dual-dot" style="background:var(--terra)"></div><div>Premium surface experience campaign</div></div>
+        <div class="dual-row"><div class="dual-dot" style="background:var(--terra)"></div><div>Non-reflective, anti-scratch, anti-stain</div></div>
+        <div class="dual-row"><div class="dual-dot" style="background:var(--terra)"></div><div>600×1200mm matt finish · lifetime quality</div></div>
+        <div class="dual-row"><div class="dual-dot" style="background:var(--terra)"></div><div>Posh TVC "The Posh Party" as hero asset</div></div>
+        <div class="dual-row"><div class="dual-dot" style="background:var(--terra)"></div><div>Audience: aspirational homeowners, couples, architects</div></div>
+        <div class="dual-row"><div class="dual-dot" style="background:var(--terra)"></div><div>Never lead on price — always on experience</div></div>
+      </div>
+    </div>
+    <div class="dual-b">
+      <div class="dual-label" style="color:#85B7EB">Campaign B</div>
+      <div class="dual-title" style="color:#fff">Mega Tiles General Range</div>
+      <div class="dual-rows" style="color:rgba(255,255,255,.55)">
+        <div class="dual-row"><div class="dual-dot" style="background:#378ADD"></div><div>Full range — all large formats, all collections</div></div>
+        <div class="dual-row"><div class="dual-dot" style="background:#378ADD"></div><div>1200×2400mm · 800×1600mm · 800×2400mm · 1200×1800mm</div></div>
+        <div class="dual-row"><div class="dual-dot" style="background:#378ADD"></div><div>Pastel Colors Fullbody · 18 colours · 3 finishes</div></div>
+        <div class="dual-row"><div class="dual-dot" style="background:#378ADD"></div><div>Glossy, HG, Legacy GVT, Matt, Gress series</div></div>
+        <div class="dual-row"><div class="dual-dot" style="background:#378ADD"></div><div>Audience: contractors, developers, B2B, hospitality</div></div>
+        <div class="dual-row"><div class="dual-dot" style="background:#378ADD"></div><div>Only brand in Sri Lanka with all large formats</div></div>
+      </div>
+    </div>
+  </div>
+  <div class="infobox" style="margin-bottom:0"><strong>How they run together</strong>Both campaigns receive their own dedicated monthly production shoot, 4 reels, and paid ad budget. They are separate creative tracks — different audience targeting, different messaging, different imagery — but both carry the "Surface Magic" brand thread. One shoot day per campaign per month.</div>
+</div>
+
+<!-- ── SLIDE 5: PRODUCT RANGE ── -->
+<div class="slide">
+  <div class="stag">04 · Products</div>
+  <div class="sh"><div class="sn">04</div><div><div class="sl">The full range</div><div class="st">What Campaign B showcases</div></div></div>
+  <div class="prod-grid">
+    <div class="prod">
+      <div class="prod-swatch" style="background:linear-gradient(135deg,#1a1a2e,#2a3a6a)"></div>
+      <div class="prod-info"><div class="prod-name">1200×2400mm Glossy / HG / Legacy GVT</div><div class="prod-sub">Botanic Blue · Carrara Gold · Estilo Onyx · Travertino Sand + more. Bookmatch capability.</div><div class="prod-usp">Sri Lanka's rarest tile format</div></div>
+    </div>
+    <div class="prod">
+      <div class="prod-swatch" style="background:linear-gradient(135deg,#e8e3d8,#d4cfc4)"></div>
+      <div class="prod-info"><div class="prod-name">800×1600mm Glossy &amp; Matt</div><div class="prod-sub">Acura White · Crusty Nelson Silver · Facade Nelson Tuape + large range of marble and stone looks.</div><div class="prod-usp">Large format for every home</div></div>
+    </div>
+    <div class="prod">
+      <div class="prod-swatch" style="background:linear-gradient(135deg,#f0ede6,#e4e0d8)"></div>
+      <div class="prod-info"><div class="prod-name">800×2400mm Glossy HG · 15mm</div><div class="prod-sub">Ariston Bianco + full range. Full-height wall panel format. 15mm thick. Seamless floor-to-ceiling tile.</div><div class="prod-usp">Full-height panel format</div></div>
+    </div>
+    <div class="prod">
+      <div class="prod-swatch" style="background:linear-gradient(135deg,#f5f2ee,#e8e4dc)"></div>
+      <div class="prod-info"><div class="prod-name">1200×1800mm Glossy / Legacy / Gress / Matt · 15mm</div><div class="prod-sub">Cloudy Onyx + full range. Multiple finish options. Hotel lobby and luxury residential.</div><div class="prod-usp">Rare large slab format</div></div>
+    </div>
+    <div class="prod">
+      <div class="prod-swatch" style="background:linear-gradient(135deg,#3a6b3a,#2d5a2d,#8b3a3a,#3a3a8b,#8b8b2d)"></div>
+      <div class="prod-info"><div class="prod-name">Pastel Colors Fullbody 600×1200mm</div><div class="prod-sub">18 colours: Dark Green, Wine, Pink, Beige, Black, Carmel, Sky, Iris, Cobalt Blue, Coffee Brown, Dark Grey, Lemon Yellow, Light Green, Light Blue, Mid Grey, Ocre Yellow, Brick Red, White.</div><div class="prod-usp">Matt / Linner / Blast · hex + herring bone + brick bone formats</div></div>
+    </div>
+    <div class="prod" style="border-top:2px solid var(--terra)">
+      <div class="prod-swatch" style="background:linear-gradient(135deg,#E8E4DC,#D4CFC4)"></div>
+      <div class="prod-info"><div class="prod-name">POSH Series 600×1200mm</div><div class="prod-sub">Candelia (Emil Bianco/Grey/Cream/Indo White) · Oxford (Megnetic/Norway Grey/Resin series) · Liner (Midas/Brillo/Rex Statuario/Supreme Blanco +)</div><div class="prod-usp">Campaign A hero — see separate track</div></div>
+    </div>
+  </div>
+</div>
+
+<!-- ── SLIDE 6: TWO AUDIENCES ── -->
+<div class="slide">
+  <div class="stag">05 · Audiences</div>
+  <div class="sh"><div class="sn">05</div><div><div class="sl">Target markets</div><div class="st">Two distinct audiences. Two campaigns.</div></div></div>
+  <div class="seg-split">
+    <div class="seg-a">
+      <div class="seg-brand" style="color:var(--terra)">Campaign A — Posh audience</div>
+      <div class="seg-title">The aspirational homeowner</div>
+      <div class="seg-desc">28–50, building or renovating a dream home. Influenced by Instagram and Pinterest. Values premium aesthetics above price. Posh speaks through lifestyle imagery and surface storytelling.</div>
+      <div class="tags"><span class="tag">Colombo suburbs</span><span class="tag">LKR 10M+ homes</span><span class="tag">Instagram-first</span><span class="tag">Home renovation</span></div>
+      <div class="seg-rule">
+        <div class="seg-title" style="margin-bottom:.35rem">The wedding-ready couple</div>
+        <div class="seg-desc" style="margin-bottom:.5rem">Newly engaged or married, building their first home. Posh's matt elegance aligns with the timeless wedding aesthetic. Peak: Jun–Aug, May pre-season.</div>
+        <div class="tags"><span class="tag">Age 26–38</span><span class="tag">New homebuyers</span><span class="tag">Wedding season</span></div>
+      </div>
+      <div class="seg-rule">
+        <div class="seg-title" style="margin-bottom:.35rem">Architects &amp; interior designers</div>
+        <div class="seg-desc" style="margin-bottom:.5rem">Specifiers choosing tiles for large projects. Posh's Liner and Oxford special surface effects give them design credibility. Target via exhibitions and sampling kits.</div>
+        <div class="tags"><span class="tag">SLIA members</span><span class="tag">Studio designers</span><span class="tag">Hospitality spec</span></div>
+      </div>
+      <div class="note" style="margin-top:.75rem">Posh vs Vinto — always compete on surface experience, never on price.</div>
+    </div>
+    <div class="seg-b">
+      <div class="seg-brand" style="color:#378ADD">Campaign B — Mega Tiles general</div>
+      <div class="seg-title">Building contractors &amp; developers</div>
+      <div class="seg-desc">Contractors, property developers, and project builders who spec large format tiles at scale. Decision driven by technical performance, availability, and format range. Mega Tiles' full format portfolio is a key differentiator.</div>
+      <div class="tags"><span class="tag">Building contractors</span><span class="tag">Property developers</span><span class="tag">Large format spec</span><span class="tag">Volume buyers</span></div>
+      <div class="seg-rule">
+        <div class="seg-title" style="margin-bottom:.35rem">Hospitality &amp; commercial operators</div>
+        <div class="seg-desc" style="margin-bottom:.5rem">Hotel groups, restaurant chains, boutique spas, retail fit-outs. Attracted by the breadth of the Mega Tile range — GVT-PGVT, slab tiles, and all large format options across multiple series.</div>
+        <div class="tags"><span class="tag">Hotels &amp; resorts</span><span class="tag">Restaurants</span><span class="tag">Spa &amp; wellness</span><span class="tag">Retail fit-out</span></div>
+      </div>
+      <div class="seg-rule">
+        <div class="seg-title" style="margin-bottom:.35rem">Pastel Colors audience</div>
+        <div class="seg-desc" style="margin-bottom:.5rem">Interior designers, F&amp;B operators, and design-forward homeowners interested in colour tile — feature walls, backsplashes, statement spaces.</div>
+        <div class="tags"><span class="tag">Interior designers</span><span class="tag">F&amp;B operators</span><span class="tag">Colour-forward homes</span></div>
+      </div>
+      <div class="note-navy" style="margin-top:.75rem">Large format tile formats are a Mega Tiles brand strength — not exclusive to any single product. Always positioned at the brand level.</div>
+    </div>
+  </div>
+</div>
+
+<!-- ── SLIDE 7: CAMPAIGN CALENDAR ── -->
+<div class="slide">
+  <div class="stag">06 · Calendar</div>
+  <div class="sh"><div class="sn">06</div><div><div class="sl">13-month plan</div><div class="st">June 2026 — June 2027</div></div></div>
+  <div style="display:flex;gap:12px;flex-wrap:wrap;margin-bottom:.9rem;font-size:10px;color:var(--text2)">
+    <span style="display:flex;align-items:center;gap:4px"><span style="width:8px;height:8px;border-radius:2px;background:#0D0D0D;display:inline-block"></span>Launch</span>
+    <span style="display:flex;align-items:center;gap:4px"><span style="width:8px;height:8px;border-radius:2px;background:#4B1528;display:inline-block"></span>Wedding season</span>
+    <span style="display:flex;align-items:center;gap:4px"><span style="width:8px;height:8px;border-radius:2px;background:#042C53;display:inline-block"></span>Arch &amp; design</span>
+    <span style="display:flex;align-items:center;gap:4px"><span style="width:8px;height:8px;border-radius:2px;background:#412402;display:inline-block"></span>Reno peak</span>
+    <span style="display:flex;align-items:center;gap:4px"><span style="width:8px;height:8px;border-radius:2px;background:#3B6D11;display:inline-block"></span>Product spotlight</span>
+  </div>
+  <div style="overflow-x:auto">
+  <table class="cal">
+    <thead>
+      <tr>
+        <th>Month</th>
+        <th>Campaign A — Posh phase</th>
+        <th>Campaign A focus</th>
+        <th>Campaign B — Mega Tiles phase</th>
+        <th>Campaign B focus</th>
+        <th>Key activation</th>
+      </tr>
+    </thead>
+    <tbody>
+      <tr><td>Jun '26</td><td><span class="badge bl">Launch</span></td><td>Posh TVC drops. Three feature reveals. Showroom event.</td><td><span class="badge bl">Brand Launch</span></td><td>Full range introduction. Heritage story. All formats revealed.</td><td>TVC live. Showroom event. Both campaigns launch simultaneously.</td></tr>
+      <tr><td>Jul '26</td><td><span class="badge bw">Wedding</span></td><td>"Dream Home" — targeting newly engaged couples. Couples' first home imagery.</td><td><span class="badge" style="background:#3B6D1118;color:#27500A">Product Spotlight</span></td><td>800×1600mm Glossy &amp; Matt series. Marble and stone range showcase.</td><td>Wedding sub-campaign begins. Meta high spend. Production shoot both tracks.</td></tr>
+      <tr><td>Aug '26</td><td><span class="badge bw">Wedding Peak</span></td><td>Before/after transformations. Bathroom feature. Peak wedding season spend.</td><td><span class="badge" style="background:#3B6D1118;color:#27500A">Product Spotlight</span></td><td>1200×2400mm slab series. Botanic Blue bookmatch. 800×2400mm full-height panels.</td><td>Highest spend month of the year. Both campaigns running at peak.</td></tr>
+      <tr><td>Sep '26</td><td><span class="badge bb">Always-On</span></td><td>Surface texture series. Architect feature. Hospitality showcase. Brand film.</td><td><span class="badge ba">Trade &amp; B2B</span></td><td>Contractor-focused. Hotel spec. Pastel Colors introduction. Mosaic formats.</td><td>B2B sub-campaign begins. Contractor audience. Pastel Colors launch for Campaign B.</td></tr>
+      <tr><td>Oct '26</td><td><span class="badge ba">Arch &amp; Design</span></td><td>"Specify Posh" — architect sampling. Surface effects deep dive. Exhibition attendance.</td><td><span class="badge ba">Trade &amp; B2B</span></td><td>Architecture exhibition — both campaigns present. Large format B2B guide. Pastel Linner vs Blast.</td><td>Architecture exhibition activation. Both campaigns at booth. Sampling kits distributed.</td></tr>
+      <tr><td>Nov '26</td><td><span class="badge ba">Arch &amp; Design</span></td><td>Hospitality feature. Design studio content. Technical performance deep dive.</td><td><span class="badge ba">Trade &amp; B2B</span></td><td>Pastel Colors deep dive — 5 hero colours. Statement wall content. Commercial project case study.</td><td>B2B community building. Design studio collab for Posh. Pastel Colors statement walls.</td></tr>
+      <tr><td>Dec '26</td><td><span class="badge br">Reno Peak</span></td><td>"New Year, New Floor." Gift-worthy home. Showroom visit push. Year highlights.</td><td><span class="badge br">Reno Peak</span></td><td>New build + renovation content. Kitchen renovation large format. Showroom visit drive.</td><td>Google Search campaign on. High spend. Both campaigns target renovation intent audience.</td></tr>
+      <tr><td>Jan '27</td><td><span class="badge br">Reno Peak</span></td><td>"New Year New Floor." Room-by-room tile guide. Anti-stain kitchen demo. Installation time-lapse.</td><td><span class="badge br">Reno Peak</span></td><td>Large format vs standard comparison. Bathroom full-height panels. Pastel Colors in bathroom.</td><td>Peak reno season spend. Google Search active. Both campaigns maximum intent audiences.</td></tr>
+      <tr><td>Feb '27</td><td><span class="badge br">Reno Peak</span></td><td>Showroom lead gen. Bathroom reno reveal. Living room transformation. Customer story.</td><td><span class="badge br">Reno Peak</span></td><td>Contractor showcase. Estilo Onyx spa feature. Restaurant Cobalt Blue wall. Range CTA.</td><td>End of reno peak. Showroom visits highest priority both campaigns.</td></tr>
+      <tr><td>Mar '27</td><td><span class="badge bb">Always-On</span></td><td>Community spotlight. 2027 trends vs Posh. Tile selection guide. Year 2 teaser.</td><td><span class="badge" style="background:#85336418;color:#993556">Pastel Feature</span></td><td>Pastel Colors hero campaign. Outdoor/terrace apps. Furniture tops. 2027 colour trends.</td><td>Lower spend month. Pastel Colors becomes the focus for Campaign B.</td></tr>
+      <tr><td>Apr '27</td><td><span class="badge ba">Arch &amp; Design</span></td><td>Commercial architecture. 2027 new range teaser. Exhibition. Mega Tiles India heritage.</td><td><span class="badge ba">Arch &amp; Design</span></td><td>April arch season — B2B spec push. Botanic Blue architecture. Exhibition. 30-year heritage.</td><td>Architecture exhibition. Both campaigns at booth. Spec season Q2 2027 opens.</td></tr>
+      <tr><td>May '27</td><td><span class="badge bw">Pre-Wedding</span></td><td>"Start now" push. New couple home planning. Dream bathroom. Real couple testimonial.</td><td><span class="badge" style="background:#85336418;color:#993556">Pastel Feature</span></td><td>Pastel Colors for new homes. Bold colour full rooms. Mosaic format guide. Year wrap.</td><td>Pre-wedding season. Meta high spend returns both campaigns.</td></tr>
+      <tr><td>Jun '27</td><td><span class="badge bl">Anniversary</span></td><td>One year of Posh. Year 2 teaser. Community spaces compilation. Year 2 launch.</td><td><span class="badge bl">Anniversary</span></td><td>Mega Tiles year 1 review. Year 2 preview. 52 weeks of spaces. Year 2 official launch.</td><td>Campaign anniversary. Both Year 2 launches. Full audience celebration content.</td></tr>
+    </tbody>
+  </table>
+  </div>
+</div>
+
+<!-- ── SLIDE 8: CONTENT ENGINE ── -->
+<div class="slide">
+  <div class="stag">07 · Content Engine</div>
+  <div class="sh"><div class="sn">07</div><div><div class="sl">Platform-native content</div><div class="st">30-day breakdown — per platform</div></div></div>
+
+  <!-- Monthly totals strip -->
+  <div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:1.5rem">
+    <div style="background:var(--bg2);border-radius:10px;padding:1rem;text-align:center;border:0.5px solid var(--border)">
+      <div style="font-size:10px;color:var(--text2);margin-bottom:4px">FB &amp; IG monthly</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--terra)">30</div>
+      <div style="font-size:10px;color:var(--text2)">pieces of content</div>
+    </div>
+    <div style="background:var(--bg2);border-radius:10px;padding:1rem;text-align:center;border:0.5px solid var(--border)">
+      <div style="font-size:10px;color:var(--text2);margin-bottom:4px">TikTok monthly</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:#0F6E56">4</div>
+      <div style="font-size:10px;color:var(--text2)">reels repurposed</div>
+    </div>
+    <div style="background:var(--bg2);border-radius:10px;padding:1rem;text-align:center;border:0.5px solid var(--border)">
+      <div style="font-size:10px;color:var(--text2);margin-bottom:4px">YouTube monthly</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--text)">4</div>
+      <div style="font-size:10px;color:var(--text2)">Shorts repurposed</div>
+    </div>
+    <div style="background:#AB604910;border-radius:10px;padding:1rem;text-align:center;border:0.5px solid #AB604940">
+      <div style="font-size:10px;color:var(--terra);margin-bottom:4px">YouTube TVC (Posh)</div>
+      <div style="font-family:'Cormorant Garamond',serif;font-size:2rem;font-weight:700;color:var(--terra)">1+4</div>
+      <div style="font-size:10px;color:var(--terra)">main TVC + short cuts</div>
+    </div>
+  </div>
+
+  <!-- Platform cards row -->
+  <div style="display:grid;grid-template-columns:2fr 1fr 1fr;gap:12px;margin-bottom:1.5rem;align-items:start">
+
+    <!-- FB & IG — primary -->
+    <div style="border:0.5px solid var(--border);border-radius:12px;overflow:hidden">
+      <div style="background:#0D0D0D;padding:1rem 1.25rem">
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:3px">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#AB6049" stroke-width="1.8" stroke-linecap="round"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="#AB6049" stroke-width="1.8" stroke-linecap="round"><rect x="2" y="2" width="20" height="20" rx="5"/><path d="M16 11.37A4 4 0 1112.63 8 4 4 0 0116 11.37z"/><circle cx="17.5" cy="6.5" r="1" fill="#AB6049" stroke="none"/></svg>
+          <span style="font-size:11px;font-weight:600;color:#fff;letter-spacing:.06em">Facebook &amp; Instagram</span>
+          <span style="margin-left:auto;font-size:9px;padding:2px 8px;background:#AB604930;color:#C4806A;border-radius:10px;font-weight:500">Primary creation</span>
+        </div>
+        <div style="font-size:10px;color:rgba(255,255,255,.35)">30-day content plan — all content originates here</div>
+      </div>
+      <div style="padding:1.1rem;display:flex;flex-direction:column;gap:6px">
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:var(--bg2);border-radius:8px">
+          <div>
+            <div style="font-size:12px;font-weight:600;color:var(--text)">Static posts</div>
+            <div style="font-size:10px;color:var(--text2)">Single image · product, lifestyle, brand quotes</div>
+          </div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--terra)">15</div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:var(--bg2);border-radius:8px">
+          <div>
+            <div style="font-size:12px;font-weight:600;color:var(--text)">Animations</div>
+            <div style="font-size:10px;color:var(--text2)">Motion graphics · feature reveals · brand stories</div>
+          </div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--terra)">4</div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:var(--bg2);border-radius:8px">
+          <div>
+            <div style="font-size:12px;font-weight:600;color:var(--text)">Reels</div>
+            <div style="font-size:10px;color:var(--text2)">From monthly shoot · 1 per week · primary video asset</div>
+          </div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--terra)">4</div>
+        </div>
+        <div style="display:flex;align-items:center;justify-content:space-between;padding:8px 10px;background:var(--bg2);border-radius:8px">
+          <div>
+            <div style="font-size:12px;font-weight:600;color:var(--text)">Photo carousels</div>
+            <div style="font-size:10px;color:var(--text2)">Multi-image · guides, comparisons, showcases</div>
+          </div>
+          <div style="font-family:'Cormorant Garamond',serif;font-size:1.6rem;font-weight:700;color:var(--terra)">7</div>
+        </div>
+        <div style="border-top:0.5px solid var(--border);padding-top:8px;display:flex;justify-content:space-between;align-items:center">
+          <span style="font-size:11px;font-weight:600;color:var(--text)">Monthly total</span>
+          <span style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--terra)">30 pieces</span>
+        </div>
+      </div>
+    </div>
+
+    <!-- TikTok + YouTube stacked -->
+    <div style="display:flex;flex-direction:column;gap:12px">
+      <!-- TikTok -->
+      <div style="border:0.5px solid var(--border);border-radius:12px;overflow:hidden">
+        <div style="background:#111;padding:.9rem 1.1rem">
+          <div style="display:flex;align-items:center;gap:7px;margin-bottom:2px">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#5DCAA5" stroke-width="1.8"><path d="M9 12a4 4 0 100 8 4 4 0 000-8z"/><path d="M15 8c0 2.2 1.8 4 4 4"/><path d="M15 2v14"/></svg>
+            <span style="font-size:11px;font-weight:600;color:#fff;letter-spacing:.06em">TikTok</span>
+          </div>
+          <div style="font-size:9px;color:rgba(255,255,255,.35)">Repurposed from FB &amp; IG</div>
+        </div>
+        <div style="padding:1rem 1.1rem">
+          <div style="display:flex;align-items:center;justify-content:space-between;margin-bottom:.6rem">
+            <div>
+              <div style="font-size:11px;font-weight:600;color:var(--text)">4 reels per month</div>
+              <div style="font-size:10px;color:var(--text2);line-height:1.5;margin-top:1px">Same 4 reels from FB &amp; IG recut for TikTok format. Trending audio swapped in. No separate TikTok shoot. Organic only — no paid TikTok ads.</div>
+            </div>
+          </div>
+          <div style="background:#1D9E7512;border-radius:6px;padding:6px 8px;font-size:10px;color:#0F6E56;font-weight:500">Repurposed · zero additional production cost</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- YouTube -->
+    <div style="border:0.5px solid var(--border);border-radius:12px;overflow:hidden">
+      <div style="background:#111;padding:.9rem 1.1rem">
+        <div style="display:flex;align-items:center;gap:7px;margin-bottom:2px">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="#AB6049" stroke-width="1.8"><path d="M22.54 6.42a2.78 2.78 0 00-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 00-1.95 1.96A29 29 0 001 12a29 29 0 00.46 5.58A2.78 2.78 0 003.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 001.95-1.95A29 29 0 0023 12a29 29 0 00-.46-5.58z"/><polygon points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" stroke="none" fill="#AB6049"/></svg>
+          <span style="font-size:11px;font-weight:600;color:#fff;letter-spacing:.06em">YouTube</span>
+        </div>
+        <div style="font-size:9px;color:rgba(255,255,255,.35)">Shorts + TVC upon approval</div>
+      </div>
+      <div style="padding:1rem 1.1rem;display:flex;flex-direction:column;gap:6px">
+        <div style="padding:7px 8px;background:var(--bg2);border-radius:8px">
+          <div style="font-size:11px;font-weight:600;color:var(--text);margin-bottom:1px">4 Shorts / month</div>
+          <div style="font-size:10px;color:var(--text2)">4 reels from FB &amp; IG uploaded as YouTube Shorts. Builds channel library month by month.</div>
+        </div>
+        <div style="border:0.5px solid #AB604940;border-radius:8px;overflow:hidden">
+          <div style="background:#AB604914;padding:5px 8px;font-size:9px;font-weight:600;color:var(--terra);letter-spacing:.06em;text-transform:uppercase">Upon TVC approval</div>
+          <div style="padding:7px 8px;display:flex;flex-direction:column;gap:5px">
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div style="font-size:10px;font-weight:600;color:var(--text)">Main TVC</div>
+                <div style="font-size:10px;color:var(--text2)">"The Posh Party" · 30 seconds</div>
+              </div>
+              <span style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--terra)">1</span>
+            </div>
+            <div style="height:0.5px;background:var(--border)"></div>
+            <div style="display:flex;justify-content:space-between;align-items:center">
+              <div>
+                <div style="font-size:10px;font-weight:600;color:var(--text)">TVC short cuts</div>
+                <div style="font-size:10px;color:var(--text2)">4 Shorts from TVC edit</div>
+              </div>
+              <span style="font-family:'Cormorant Garamond',serif;font-size:1.3rem;font-weight:700;color:var(--terra)">4</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Flow note -->
+  <div style="background:var(--bg2);border-radius:10px;padding:1rem 1.25rem;display:flex;align-items:center;gap:12px;margin-bottom:1rem;flex-wrap:wrap;border:0.5px solid var(--border)">
+    <div style="font-size:11px;font-weight:600;color:var(--text);white-space:nowrap">Content flow</div>
+    <div style="display:flex;align-items:center;gap:6px;flex-wrap:wrap;font-size:11px;color:var(--text2)">
+      <span style="padding:3px 10px;background:#0D0D0D;color:#AB6049;border-radius:20px;font-size:10px;font-weight:500">Monthly shoot</span>
+      <span style="color:var(--terra)">→</span>
+      <span style="padding:3px 10px;background:var(--terra-pale);color:var(--terra);border-radius:20px;font-size:10px;font-weight:500">FB &amp; IG (30 pieces)</span>
+      <span style="color:var(--terra)">→</span>
+      <span style="padding:3px 10px;background:#1D9E7512;color:#0F6E56;border-radius:20px;font-size:10px;font-weight:500">TikTok (4 reels recut)</span>
+      <span style="color:var(--terra)">→</span>
+      <span style="padding:3px 10px;background:#AB604912;color:var(--terra);border-radius:20px;font-size:10px;font-weight:500">YouTube (4 Shorts)</span>
+    </div>
+  </div>
+
+  <div class="infobox" style="margin-bottom:0"><strong>Content tone — anchored to brand voice</strong>Every reel, caption, animation, and short must carry the Mega Tile voice: elevated but approachable, sensory and poetic, architect-informed but homeowner-friendly. "Surface Magic" is the thread running through everything. Never lead on price — let the surface do the talking.</div>
+</div>
+
+<!-- ── SLIDE 9: PAID ADVERTISING ── -->
+<div class="slide">
+  <div class="stag">08 · Paid Advertising</div>
+  <div class="sh"><div class="sn">08</div><div><div class="sl">Paid strategy</div><div class="st">Three platforms. Two audiences.</div></div></div>
+  <div class="plat-strip">
+    <div class="plat" style="border-top:2px solid var(--terra)">
+      <div class="plat-name">Meta Ads (Facebook + Instagram)</div>
+      <div class="plat-pct">50%</div>
+      <div class="plat-role">Primary platform for both campaigns. Posh lifestyle creative + Mega Tiles range ads running as separate ad sets. Retargeting, wedding intent, homeowner awareness, and B2B developer targeting all run here.</div>
+    </div>
+    <div class="plat" style="border-top:2px solid #888780">
+      <div class="plat-name">Google Ads (Search + Display)</div>
+      <div class="plat-pct">30%</div>
+      <div class="plat-role">High-intent search. Keywords: "large format tiles Sri Lanka", "600×1200 tiles", "Posh tiles", "tile showroom Colombo", "porcelain slab". Peaks during reno season Dec–Feb. Display retargeting both audiences.</div>
+    </div>
+    <div class="plat" style="border-top:2px solid #888780">
+      <div class="plat-name">YouTube Ads (Pre-roll)</div>
+      <div class="plat-pct">20%</div>
+      <div class="plat-role">Posh TVC and 15s short cut pre-roll. Targeted at home renovation and interior design interest audiences. 15s non-skippable for awareness. Full TVC for retargeting warm Posh audiences.</div>
+    </div>
+  </div>
+  <div class="g2" style="margin-bottom:0">
+    <div class="infobox"><strong>Campaign A — Posh paid strategy</strong>Dedicated ad set. Premium lifestyle creative from monthly shoot. TVC cuts. Feature demos. Target: homeowners 28–55 Colombo + suburbs, newly engaged couples, interior designers. Never lead on price in ad copy.</div>
+    <div class="infobox"><strong>Campaign B — Mega Tiles paid strategy</strong>Broader range awareness. Google Search for contractor, developer, and renovation queries. Meta targeting commercial operators, property developers, and homeowners. Large format positioning at brand level.</div>
+  </div>
+</div>
+
+<!-- ── SLIDE 10: TVC SCRIPT ── -->
+<div class="slide-dark">
+  <div class="stag-d">09 · TVC Script</div>
+  <div class="sh"><div class="sn" style="opacity:.15;color:var(--terra)">09</div><div><div class="sl" style="color:var(--terra)">YouTube TVC — Campaign A</div><div class="st-w">"The Posh Party" — 30-second script</div></div></div>
+  <div style="font-size:11px;color:rgba(255,255,255,.3);margin-bottom:1.25rem">Two cast members · Three feature reveals · Party setting · Posh Candelia Emil Bianco throughout · June 2026 launch</div>
+  <div class="cast-row">
+    <div><span class="cpill cp-e">ELENA — The host</span><div class="clbl">Glamorous, composed, effortlessly unbothered.</div></div>
+    <div><span class="cpill cp-k">SIR KNOX — The knight</span><div class="clbl">Full plate armour. Longsword. Completely out of place.</div></div>
+  </div>
+  <div class="script-wrap">
+    <div><span class="tc">[00:00]</span></div>
+    <div class="sdir">Wide shot — a lavish evening party. Stunning home with Posh tile floors throughout. Guests, music, candlelight. The floor is the room's statement.</div>
+    <div class="sdiv"></div>
+    <div style="margin-bottom:4px"><span class="tc">[00:04]</span><span class="cpill cp-k" style="font-size:10px">SIR KNOX</span></div>
+    <div class="sdial">*Crashes through the grand entrance — armour clanking, longsword in hand, completely uninvited.*<br>"I heard there was a challenge worthy of my blade."</div>
+    <div style="margin-bottom:4px"><span class="tc">[00:08]</span><span class="cpill cp-e" style="font-size:10px">ELENA</span></div>
+    <div class="sdial">*Turns slowly, completely unbothered, sips her drink.*<br>"Darling… do your worst."</div>
+    <div class="sdiv"></div>
+    <div><span class="tc">[00:11]</span></div>
+    <div class="sdir">REVEAL 1 — ANTI-STAIN: A waiter trips. Full tray of red wine crashes in slow motion onto the Posh floor. Crowd gasps. Elena doesn't flinch. Wine beads off — floor: pristine.</div>
+    <div class="ssuper">SUPER: "ANTI-STAIN — Nothing leaves a mark."</div>
+    <div><span class="tc">[00:17]</span></div>
+    <div class="sdir">REVEAL 2 — ANTI-SCRATCH: Sir Knox raises his longsword and drags it slowly across the floor. Crowd winces. Camera reveals — not a single scratch.</div>
+    <div style="margin-bottom:4px"><span class="cpill cp-k" style="font-size:10px">SIR KNOX</span></div>
+    <div class="sdial">*Stares down at the flawless surface, baffled.*<br>"...Sorcery."</div>
+    <div class="ssuper">SUPER: "ANTI-SCRATCH — Unbowed. Unblemished."</div>
+    <div><span class="tc">[00:23]</span></div>
+    <div class="sdir">REVEAL 3 — NON-REFLECTIVE: A photographer's flash fires. Every surface glares — except the Posh floor. Matt tile absorbs light beautifully. No blind spots.</div>
+    <div style="margin-bottom:4px"><span class="cpill cp-e" style="font-size:10px">ELENA</span></div>
+    <div class="sdial">*Winks at camera.*<br>"Not everything that's beautiful has to blind you."</div>
+    <div class="ssuper">SUPER: "NON-REFLECTIVE — Beauty without the glare."</div>
+    <div class="sdiv"></div>
+    <div><span class="tc">[00:28]</span></div>
+    <div class="sdir">Posh logo lock-up on the tile floor. Clean. Minimal. The surface is the hero.</div>
+    <div class="sfinal">"POSH by Mega Tile. Because your floor deserves a lifetime."</div>
+  </div>
+</div>
+
+<!-- ── SLIDE 11: CTA ── -->
+<div class="cta-slide">
+  <div class="cta-label">Mega Tile · Surface Magic Campaign · 2026–2027</div>
+  <div class="cta-h">Ready to tell<br><span>your surface story?</span></div>
+  <div class="cta-bar"></div>
+  <div class="cta-s">13 months. Two campaigns. One big idea.<br>June 2026 — June 2027 · 30 pieces/month on FB &amp; IG · TikTok &amp; YouTube repurposed · Paid on 3 platforms · YouTube TVC ready to produce.</div>
+  <div class="cta-btns">
+    <a class="btn-p" href="mailto:sales@megatile.lk">Get in Touch</a>
+    <a class="btn-g" href="https://www.megatile.lk" target="_blank">View megatile.lk</a>
+  </div>
+  <div style="margin-top:2rem;padding-top:1.5rem;border-top:0.5px solid rgba(255,255,255,.08)">
+    <div style="font-size:10px;color:rgba(255,255,255,.25);letter-spacing:.12em;text-transform:uppercase;margin-bottom:.3rem">Presented by</div>
+    <div style="font-size:14px;font-weight:500;color:rgba(255,255,255,.55);letter-spacing:.04em">Artiste Connection Agency Pvt Ltd</div>
+  </div>
+</div>
+
+</div>
+</div>
+</body>
+</html>
